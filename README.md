@@ -1,20 +1,3 @@
-<<<<<<< HEAD
-## NFL Stat Tracker
-A console-based C++ application for tracking player statistics across NFL and CFB positions.
-  Built to practice C++ fundamentals, including pointer-to-member syntax, struct-based data modeling, and file persistence with ofstream/ifstream. Actively developed with a focus on clean, scalable design.
-
-## Features
-Add and remove players by position
-Position-specific stat tracking (QB, RB, WR, TE, OL, DL, LB, DB)
-Edit individual stats from an interactive menu
-Data persists between sessions via file save/load
-
-## Planned Features
-Search and filter players
-Sort players by stat
-Sort Stats by Season
-GUI interface
-=======
 ## Football Stat Tracker
 
 A console-based C++ app for recording player stats manually, built for a friends' league or fantasy group. Enter each player's stats yourself, edit them as games are played, and keep everything saved between sessions.
@@ -40,16 +23,14 @@ Built to practice C++ fundamentals, including pointer-to-member syntax, struct-b
 - Sort players by stat
 - Season-by-season stat tracking
 - GUI interface
->>>>>>> 186be6f (Corrected README)
 
 ## How to Compile and Run
 g++ -o stattrack stattrack.cpp
 ./stattrack
 
-<<<<<<< HEAD
 ## Sample Output
 ```
-NFL Stat Indicator v0.0.1
+Football Stat Indicator v0.0.1
 
 Menu:
 
@@ -100,7 +81,7 @@ Stat updated!
 ```
 
 =======
->>>>>>> 186be6f (Corrected README)
+
 ## Positions Supported
 QB, RB, WR, TE, OT, OG, C, DE, DT, OLB, ILB, CB, FS, SS
 
